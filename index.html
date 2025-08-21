@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toko Digital Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Toko Digital Premium</h1>
+    <p>Pilih, isi ID, bayar, selesai—tanpa ribet!</p>
+  </header>
+
+  <section class="hero">
+    <p>Ingin top-up cepat? Pilih produk dibawah!</p>
+  </section>
+
+  <main class="products">
+    <!-- Contoh produk -->
+    <div class="prod-card" data-product="Gamecredit 100K" data-price="100000">
+      <h2>Gamecredit 100K</h2>
+      <p>Rp100.000</p>
+      <button onclick="selectProduct(this)">Pilih</button>
+    </div>
+    <div class="prod-card" data-product="Voucher 50K" data-price="50000">
+      <h2>Voucher 50K</h2>
+      <p>Rp50.000</p>
+      <button onclick="selectProduct(this)">Pilih</button>
+    </div>
+    <!-- Tambahkan produk lain bila perlu -->
+  </main>
+
+  <section class="order-form">
+    <h2>Isi Pesanan</h2>
+    <form id="orderForm">
+      <label>Produk Terpilih</label>
+      <input type="text" id="selProduct" readonly />
+
+      <label>Harga</label>
+      <input type="text" id="selPrice" readonly />
+
+      <label>Nomor ID/Username</label>
+      <input type="text" id="userId" required />
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
